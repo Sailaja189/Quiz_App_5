@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <div id="start">
+        <h2>Start Quiz</h2>
+        <input type="text" id="name" placeholder="Enter Name">
+        <select id="subject">
+            <option value="">Select Subject</option>
+            <option value="html">HTML</option>
+            <option value="java">Java</option>
+            <option value="python">Python</option>
+        </select>
+        <button onclick="startQuiz()">Start</button>
+    </div>
+    <div id="quiz" class="hide">
+        <div class="top">
+            <span id="timer">Time: 15</span>
+            <span id="score">Score: 0</span>
+        </div>
+        <h3 id="question"></h3>
+        <div id="options"></div>
+    </div>
+    <div id="result" class="hide">
+        <h2>Quiz Completed 🎉</h2>
+        <p id="final"></p>
+        <h3>Leaderboard</h3>
+        <ul id="board"></ul>
+        <button onclick="location.reload()">Restart</button>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
